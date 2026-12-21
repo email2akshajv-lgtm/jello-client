@@ -1,4 +1,4 @@
-﻿<Application x:Class="Bloxstrap.App"
+<Application x:Class="Bloxstrap.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:local="clr-namespace:Bloxstrap"
@@ -15,6 +15,9 @@
                 <ResourceDictionary x:Name="Default" Source="UI/Style/Default.xaml" />
             </ResourceDictionary.MergedDictionaries>
 
+            <Color x:Key="SystemAccentColor">#E63946</Color>
+            <Color x:Key="SystemAccentColorSecondary">#FF5964</Color>
+            <Color x:Key="SystemAccentColorTertiary">#FF8FA3</Color>
             <FontFamily x:Key="Rubik">pack://application:,,,/Resources/Fonts/#Rubik Light</FontFamily>
 
             <Style TargetType="Hyperlink">
