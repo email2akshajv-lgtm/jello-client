@@ -9,3 +9,5 @@ Roblox launcher fork of Corestrap/Bloxstrap (MIT), made to fix Lunar-for-Roblox 
 - Mods, Discord Rich Presence, server location, themes
 
 Not affiliated with Roblox, Lunar, or Corestrap. Upstream credit kept in LICENSE.
+
+Build: GitHub Actions CI (Release) artifact.
