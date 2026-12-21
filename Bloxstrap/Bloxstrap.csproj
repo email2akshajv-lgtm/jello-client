@@ -12,7 +12,7 @@
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <AssemblyName>Corestrap</AssemblyName>
+    <AssemblyName>JELLOClient</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>
