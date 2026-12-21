@@ -18,7 +18,7 @@
             <Color x:Key="SystemAccentColor">#E63946</Color>
             <Color x:Key="SystemAccentColorSecondary">#FF5964</Color>
             <Color x:Key="SystemAccentColorTertiary">#FF8FA3</Color>
-            <FontFamily x:Key="Rubik">pack://application:,,,/Resources/Fonts/#Rubik Light</FontFamily>
+            <FontFamily x:Key="Rubik">Poppins</FontFamily>
 
             <Style TargetType="Hyperlink">
                 <Style.Triggers>
