@@ -17,10 +17,10 @@ namespace Bloxstrap
 #if QA_BUILD
         public const string ProjectName = "Corestrap-QA";
 #else
-        public const string ProjectName = "Corestrap";
+        public const string ProjectName = "JELLOClient";
 #endif
         public const string ProjectOwner = "Selvoxel Software";
-        public const string ProjectRepository = "selvoxel/corestrap";
+        public const string ProjectRepository = "email2akshajv-lgtm/jello-client";
 
         public const string RobloxPlayerAppName = "RobloxPlayerBeta";
         public const string RobloxStudioAppName = "RobloxStudioBeta";
