@@ -362,13 +362,13 @@ namespace Bloxstrap
                 // but the old version is at Bloxstrap.exe and the new version will look for Corestrap.exe
                 // so we need to trick it by coping the old version over
                 if (File.Exists(Paths.ApplicationOld) && !File.Exists(Paths.Application))
-                    File.Copy(Paths.ApplicationOld, Paths.Application);
+                    File.Copy(Paths.ApplicationOld, Paths.Application, true);
 
                 // ensure executable is in the install directory
                 if (Paths.Process != Paths.Application && !File.Exists(Paths.Application))
                 {
                     Logger.WriteLine(LOG_IDENT, "Copying to install directory");
-                    File.Copy(Paths.Process, Paths.Application);
+                    File.Copy(Paths.Process, Paths.Application, true);
                 }
 
                 Logger.Initialize(LaunchSettings.UninstallFlag.Active);
